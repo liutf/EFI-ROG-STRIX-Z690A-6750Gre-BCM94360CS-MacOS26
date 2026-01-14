@@ -116,7 +116,8 @@ EFI/
   
 
 - Geekbench 6 + Cinebench R23 性能测试
-<img width="4608" height="2416" alt="e6b8c0e38de0f2471e9ec8c1d8bf46bf" src="https://github.com/user-attachments/assets/4423e6c4-4929-4e67-8215-287b7bcad84a" />
+![PixPin_2026-01-14_23-07-55](https://github.com/user-attachments/assets/2771c0a5-f6da-4797-95b4-e2dd5464ca47)
+
 
 
 
