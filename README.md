@@ -106,15 +106,18 @@ EFI/
 
 ## 系统截图
 - OC Kernel配置
+![PixPin_2026-01-14_23-03-50](https://github.com/user-attachments/assets/70faa986-d925-4c9e-8207-d115268e7a28)
 
   
 
 - OpenCore引导界面
+<img width="1722" height="1080" alt="image" src="https://github.com/user-attachments/assets/da0eaf52-7735-44f6-8103-764fee613da0" />
 
   
 
 - Geekbench 6 + Cinebench R23 性能测试
-![9d35aa34b7c9163bff95ae196e0b2ef1](https://github.com/user-attachments/assets/afac7133-dff5-4366-9401-8bc8d15161fe)
+<img width="4608" height="2416" alt="e6b8c0e38de0f2471e9ec8c1d8bf46bf" src="https://github.com/user-attachments/assets/4423e6c4-4929-4e67-8215-287b7bcad84a" />
+
 
 
 
